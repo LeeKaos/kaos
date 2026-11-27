@@ -1,0 +1,3151 @@
+[
+  {
+    "name": "0 WioSinema",
+    "internalName": "WioSinema",
+    "version": 97,
+    "description": "WioSinema - Türkçe film ve dizi sağlayıcıları tek katalogda. Seçili kaynaklar ve alternatif eşleşmeler taranır.",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/WioSinema.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/logo.png",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 2426479,
+    "fileHash": "sha256-d12058c5b71bf172ca712f19457a66c64af430b0fead70d38b398bed97d894a8",
+    "apiVersion": 1,
+    "hash": "d12058c5b71bf172ca712f19457a66c64af430b0fead70d38b398bed97d894a8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TurkishCineStream.cs3",
+    "status": 3,
+    "version": 26,
+    "name": "1 TurkishCineStream",
+    "internalName": "TurkishCineStream",
+    "authors": [
+      "Wiojelt",
+      "megix"
+    ],
+    "description": "Yerleşik CineStream kataloğu ve Türkçe altyazı kaynakları; ikinci eklenti indirmeden çalışır.",
+    "fileSize": 391583,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/turkishcinestream.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8490832e53db8193c6f1ab039c33c620f7b9946b5ac2d50b782c995f21edcced"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/BelgeselX.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "BelgeselX",
+    "internalName": "BelgeselX",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Belgesel X · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 143611,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-5a281f86ddd532e4e352c7e1847ae0efbe5d8d90e27b104b093a6c49317dd3a1",
+    "hash": "5a281f86ddd532e4e352c7e1847ae0efbe5d8d90e27b104b093a6c49317dd3a1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DDizi.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "DDizi",
+    "internalName": "DDizi",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "D Dizi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 113110,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-3881353583d130d0a9b1346a24361ef46b99e1a9b0b6778089a2bbc1f4585090",
+    "hash": "3881353583d130d0a9b1346a24361ef46b99e1a9b0b6778089a2bbc1f4585090"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DiziBox.cs3",
+    "status": 3,
+    "version": 11,
+    "name": "DiziBox",
+    "internalName": "DiziBox",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Dizi Box · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 122482,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-cadb8a6abaa06517b21cd0ded9e7420466090beb42d037fd2566f79289585257",
+    "hash": "cadb8a6abaa06517b21cd0ded9e7420466090beb42d037fd2566f79289585257"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Dizilla.cs3",
+    "status": 3,
+    "version": 18,
+    "name": "Dizilla",
+    "internalName": "Dizilla",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Dizilla · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 269819,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-379b7a648abfba824e87810c00dfc53120669ddff3bce5bdc2dd91d37a7ba01c",
+    "hash": "379b7a648abfba824e87810c00dfc53120669ddff3bce5bdc2dd91d37a7ba01c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DiziBol.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "DiziBol",
+    "internalName": "DiziBol",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "DiziBol; bazı filmlerde kaynak bulunmayabilir ve bu ayrıntı sayfasında belirtilir.",
+    "fileSize": 139195,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-80d33a6d0d4328d257388e82694888c4603b32a03f6cfd90c6a20fadee172654",
+    "hash": "80d33a6d0d4328d257388e82694888c4603b32a03f6cfd90c6a20fadee172654"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DiziMom.cs3",
+    "status": 3,
+    "version": 11,
+    "name": "DiziMom",
+    "internalName": "DiziMom",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Dizi Mom · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 138629,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/DiziMom.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-0a9dda18b541163e905dfeab79af438db375df139d1b92659b07de3acfc18786",
+    "hash": "0a9dda18b541163e905dfeab79af438db375df139d1b92659b07de3acfc18786"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DiziPalHub.cs3",
+    "status": 3,
+    "version": 28,
+    "name": "DiziPalHub",
+    "internalName": "DiziPalHub",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "DiziPal Hub · Son Bölümler, 1592, 2225, DDiziPal ve Orjinal 15 kaynakları tek merkezde",
+    "fileSize": 242385,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/DiziPalHub.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d7d1e1b94b7b36ee666f6c9c84ae33fdcd751d9b4c00c403389c1284da47e8b5",
+    "hash": "d7d1e1b94b7b36ee666f6c9c84ae33fdcd751d9b4c00c403389c1284da47e8b5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DiziRella.cs3",
+    "status": 3,
+    "version": 11,
+    "name": "DiziRella",
+    "internalName": "DiziRella",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "DiziRella · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 139197,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-986928647db780ee7165199dfaf416e265def505c6b681cdf0f31d9cc36e80ae",
+    "hash": "986928647db780ee7165199dfaf416e265def505c6b681cdf0f31d9cc36e80ae"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DiziYou.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "DiziYou",
+    "internalName": "DiziYou",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Dizi You · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 115625,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-cae5d8b46f89574196ae2c89f11d557be6cb7c88fe15248a3ae4c06c692c8ba5",
+    "hash": "cae5d8b46f89574196ae2c89f11d557be6cb7c88fe15248a3ae4c06c692c8ba5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Dmax.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Dmax",
+    "internalName": "Dmax",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "DMAX · Belgesel, Macera, Canlı TV & Popüler Programlar (dmax.com.tr)",
+    "fileSize": 113520,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Documentary",
+      "TvSeries",
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/dmaxcomtr_logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-f03c1d5fdb4f7fac476a763e6686cd58e40dc5d6a950f65e05797a43e7b52f13",
+    "hash": "f03c1d5fdb4f7fac476a763e6686cd58e40dc5d6a950f65e05797a43e7b52f13"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/FilmMakinesi.cs3",
+    "status": 3,
+    "version": 9,
+    "name": "FilmMakinesi",
+    "internalName": "FilmMakinesi",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Film Makinesi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 112513,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-2bb02623ee4be04968e27e8b601c955162781e1efa0931ec45a69c4b290c71fb",
+    "hash": "2bb02623ee4be04968e27e8b601c955162781e1efa0931ec45a69c4b290c71fb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/FilmModu.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "FilmModu",
+    "internalName": "FilmModu",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Film Modu · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 111444,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/FilmModu.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-e8dd82237e3398b260413768f3fab981b4fb582211a945dd14b22f0b98058c8b",
+    "hash": "e8dd82237e3398b260413768f3fab981b4fb582211a945dd14b22f0b98058c8b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/FullHDFilm.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "FullHDFilm",
+    "internalName": "FullHDFilm",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Full H D Film · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 119660,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-e142363eceb1b479b9901d8d9701cf955a33417f4f277d9986793d7577956a92",
+    "hash": "e142363eceb1b479b9901d8d9701cf955a33417f4f277d9986793d7577956a92"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/FullHDFilmizlesene.cs3",
+    "status": 3,
+    "version": 12,
+    "name": "FullHDFilmizlesene",
+    "internalName": "FullHDFilmizlesene",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Full H D Filmizlesene · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 144387,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-df8364de8db7194088baa7495b4a28432fc381982d637bb30f322d212907b1ae",
+    "hash": "df8364de8db7194088baa7495b4a28432fc381982d637bb30f322d212907b1ae"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/HDFilmCehennemi.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "HDFilmCehennemi",
+    "internalName": "HDFilmCehennemi",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 122949,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-c43091af7f9adf7a04a3c1c5df9b5fe298c9278d8c858def43969c0fb5f177a4",
+    "hash": "c43091af7f9adf7a04a3c1c5df9b5fe298c9278d8c858def43969c0fb5f177a4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/HDFilmDelisi.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "HDFilmDelisi",
+    "internalName": "HDFilmDelisi",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "H D Film Delisi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 155629,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-87ca54d40dd82417261f8b5f12d230165b35450acce039413858e0f20d3ff065",
+    "hash": "87ca54d40dd82417261f8b5f12d230165b35450acce039413858e0f20d3ff065"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/HDFilmizleBest.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "HDFilmizleBest",
+    "internalName": "HDFilmizleBest",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "H D Filmizle Best · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 114929,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-a9a142a4715bd92b3440fdfa3207e9532ea0e1c2c5ed367617db23435b8cf72f",
+    "hash": "a9a142a4715bd92b3440fdfa3207e9532ea0e1c2c5ed367617db23435b8cf72f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/HDFilmIzleInk.cs3",
+    "status": 3,
+    "version": 11,
+    "name": "HDFilmIzleInk",
+    "internalName": "HDFilmIzleInk",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "HDFilmİzle Ink · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 131377,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-90520e065def4b52c12328074d1c4c7269865ad9c81bb46588385264a77f9996",
+    "hash": "90520e065def4b52c12328074d1c4c7269865ad9c81bb46588385264a77f9996"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/HDFilmIzleVip.cs3",
+    "status": 3,
+    "version": 11,
+    "name": "HDFilmIzleVip",
+    "internalName": "HDFilmIzleVip",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "HDFilmİzle Vip · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 131394,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-9f2a0e4a4ca1156025a3c73adb3c9a2dac9ddc1912026d7d38097d1b44ec0ea1",
+    "hash": "9f2a0e4a4ca1156025a3c73adb3c9a2dac9ddc1912026d7d38097d1b44ec0ea1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/JetFilmizle.cs3",
+    "status": 3,
+    "version": 9,
+    "name": "JetFilmizle",
+    "internalName": "JetFilmizle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Jet Filmizle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 124488,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-223227635bf0c2cdc7038cba81f6f00edf2e5615a594e596e9336ba7c46c364e",
+    "hash": "223227635bf0c2cdc7038cba81f6f00edf2e5615a594e596e9336ba7c46c364e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/KultFilmler.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "KultFilmler",
+    "internalName": "KultFilmler",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Kult Filmler · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 118746,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-dd311e265a47220e0858f3950a580ffac594d856b41a18948426cf4d2d806e0c",
+    "hash": "dd311e265a47220e0858f3950a580ffac594d856b41a18948426cf4d2d806e0c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/LiderFilmIzle.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "LiderFilmIzle",
+    "internalName": "LiderFilmIzle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "LiderFilmİzle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 139271,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-e4760e93c9c2070783a163d3902d23fc1e48e8fbeac9e0d66d229f0aec5ede1a",
+    "hash": "e4760e93c9c2070783a163d3902d23fc1e48e8fbeac9e0d66d229f0aec5ede1a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/PowerSinema.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "PowerSinema",
+    "internalName": "PowerSinema",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Power Sinema · 9.000+ Yerli & Yabancı Sinema, Animasyon ve Seri Filmler",
+    "fileSize": 127254,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "AnimeMovie",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8a946b6541ef9226556df4ae421b0b2449bd97607241a5de7942bd6e2bd2207c",
+    "hash": "8a946b6541ef9226556df4ae421b0b2449bd97607241a5de7942bd6e2bd2207c"
+  },
+  {
+    "internalName": "SelcukFlix",
+    "name": "SelcukFlix",
+    "version": 9,
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/SelcukFlix.cs3",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileHash": "sha256-82301d734fd7108c9de4e1d351804dcf44298c46ffcee63d7ff9cfde5f8100e7",
+    "fileSize": 294472,
+    "status": 3,
+    "apiVersion": 1,
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "authors": [
+      "Wiojelt"
+    ],
+    "hash": "82301d734fd7108c9de4e1d351804dcf44298c46ffcee63d7ff9cfde5f8100e7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/SetFilmIzle.cs3",
+    "status": 3,
+    "version": 11,
+    "name": "SetFilmIzle",
+    "internalName": "SetFilmIzle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Set Film Izle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 123249,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-d496ce77c2df948ea754a16a404bcb58a48c29b02bed77b4cadf62df53ca520c",
+    "hash": "d496ce77c2df948ea754a16a404bcb58a48c29b02bed77b4cadf62df53ca520c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/SezonlukDizi.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "SezonlukDizi",
+    "internalName": "SezonlukDizi",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Sezonluk Dizi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 124477,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-98d81130e276abdaef899bb4395d7efef182b57606cb265096ec4c27a4b93f6a",
+    "hash": "98d81130e276abdaef899bb4395d7efef182b57606cb265096ec4c27a4b93f6a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Tlctr.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "Tlctr",
+    "internalName": "Tlctr",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Tlctr · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 108169,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-f81006b91b12dc76737309eece58fc7e1053a95db2c29d87ed42dfee1def7ece",
+    "hash": "f81006b91b12dc76737309eece58fc7e1053a95db2c29d87ed42dfee1def7ece"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TrDiziIzle.cs3",
+    "status": 3,
+    "version": 9,
+    "name": "TrDiziIzle",
+    "internalName": "TrDiziIzle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TrDiziİzle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 139163,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-43085f24e496bd549e9c16a727f2fe2a5561e8d6aa96fcf4d4a5d41235c816c9",
+    "hash": "43085f24e496bd549e9c16a727f2fe2a5561e8d6aa96fcf4d4a5d41235c816c9"
+  },
+  {
+    "internalName": "TvDiziler",
+    "name": "TvDiziler",
+    "version": 1,
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TvDiziler.cs3",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileHash": "sha256-09aa49b326aa151d9c73f58d6c4dec50cf40bb13e688cfb0c4da38f578d8f5e8",
+    "fileSize": 2028325,
+    "status": 3,
+    "apiVersion": 1,
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "authors": [
+      "Wiojelt"
+    ],
+    "hash": "09aa49b326aa151d9c73f58d6c4dec50cf40bb13e688cfb0c4da38f578d8f5e8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/YabanciDizi.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "YabanciDizi",
+    "internalName": "YabanciDizi",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Yabanci Dizi · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 137869,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-2a42218e15b76d1da7d74bab1051b36c04b1bb35c2f1fab94e7e74c753f64efe",
+    "hash": "2a42218e15b76d1da7d74bab1051b36c04b1bb35c2f1fab94e7e74c753f64efe"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/YesilCamTv.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "YesilCamTv",
+    "internalName": "YesilCamTv",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
+    "fileSize": 111764,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-55e75de0e2bfb58e0fb3e8b52ef70fddee6d91760cccef21f35fa560dbd32013",
+    "hash": "55e75de0e2bfb58e0fb3e8b52ef70fddee6d91760cccef21f35fa560dbd32013"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/WebteIzle.cs3",
+    "status": 3,
+    "version": 16,
+    "name": "WebteIzle",
+    "internalName": "WebteIzle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WebteIzle tekil sağlayıcı; katalog ve oynatma isteklerinde Cloudflare çözücü kullanır.",
+    "fileSize": 118108,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-86a07d90d8c3ce6b6efd34a9dc32d9401aad08f1d1c5983f90ee393015100012",
+    "hash": "86a07d90d8c3ce6b6efd34a9dc32d9401aad08f1d1c5983f90ee393015100012"
+  },
+  {
+    "name": "SinemaTV",
+    "internalName": "SinemaTV",
+    "version": 9,
+    "description": "SinemaTV · Azərbaycan və xarici filmlər, seriallar və cizgi filmləri.",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/SinemaTV.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/sinematv.png",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Cartoon"
+    ],
+    "language": "az",
+    "status": 3,
+    "fileSize": 135132,
+    "fileHash": "sha256-d1460d24bf2543ac1c399f7cddcb8bbd07e21fef15c0fa0b053b840e12aa87d9",
+    "apiVersion": 1,
+    "hash": "d1460d24bf2543ac1c399f7cddcb8bbd07e21fef15c0fa0b053b840e12aa87d9"
+  },
+  {
+    "name": "RecTV",
+    "internalName": "RecTV",
+    "version": 6,
+    "description": "RecTV - Canlı TV, Spor, Film ve Dizi sağlayıcısı.",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/RecTV.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/logo.png",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 144212,
+    "fileHash": "sha256-7852d7c9d1fa35e6b276302155552cf3aba32bd2b4e2ad3fc0c69c4422042019",
+    "apiVersion": 1,
+    "hash": "7852d7c9d1fa35e6b276302155552cf3aba32bd2b4e2ad3fc0c69c4422042019"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Catcast.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "Catcast TV",
+    "internalName": "Catcast",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Catcast TV · Sadece Türkçe Canlı Kanallar (Ulusal, Haber, Sinema, Dizi, Spor, Müzik, Çocuk, Belgesel)",
+    "fileSize": 123479,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/catcast.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684",
+    "hash": "5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684"
+  },
+  {
+    "name": "Deokwave",
+    "internalName": "Deokwave",
+    "version": 13,
+    "description": "Deokwave · 4K Ultra HD anime sağlayıcısı",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Deokwave.cs3",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 132083,
+    "fileHash": "sha256-6accd78413312f8fea00180b34296a2ecb0a8072e57ffe351a932cfae09840d6",
+    "apiVersion": 1,
+    "hash": "6accd78413312f8fea00180b34296a2ecb0a8072e57ffe351a932cfae09840d6"
+  },
+  {
+    "name": "TRanimaci",
+    "internalName": "TRanimaci",
+    "version": 10,
+    "description": "TRanimaci · Anime sağlayıcısı",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TRanimaci.cs3",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 111632,
+    "fileHash": "sha256-985875e131fce17cfd0ad0904dd1265ba5d4f8cae6b99bba13e480de503c05cf",
+    "apiVersion": 1,
+    "hash": "985875e131fce17cfd0ad0904dd1265ba5d4f8cae6b99bba13e480de503c05cf"
+  },
+  {
+    "name": "WebDramaTurkey",
+    "internalName": "WebDramaTurkey",
+    "version": 10,
+    "description": "WebDramaTurkey · Asya ve Kore dizileri, Çin, Japon dizileri ve filmleri tek sağlayıcıda.",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/WebDramaTurkey.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/WebDramaTurkey.svg",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie",
+      "Anime",
+      "Others"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 140524,
+    "fileHash": "sha256-a6711d784bc0f995b8dac2c899ec4bcd36138052e6e403522d2855238942d9a2",
+    "apiVersion": 1,
+    "hash": "a6711d784bc0f995b8dac2c899ec4bcd36138052e6e403522d2855238942d9a2"
+  },
+  {
+    "name": "AsyaWatch",
+    "internalName": "AsyaWatch",
+    "version": 3,
+    "description": "AsyaWatch · Asya dizileri",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/AsyaWatch.cs3",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 121700,
+    "fileHash": "sha256-dbe277fc70a32547012098e0724ab5ca10d770f0d271ecf5e939b85d232ad38e",
+    "apiVersion": 1,
+    "hash": "dbe277fc70a32547012098e0724ab5ca10d770f0d271ecf5e939b85d232ad38e"
+  },
+  {
+    "name": "DiziWatch",
+    "internalName": "DiziWatch",
+    "version": 12,
+    "description": "DiziWatch · Anime ve Dizi sağlayıcısı",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DiziWatch.cs3",
+    "tvTypes": [
+      "Anime",
+      "TvSeries"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 110804,
+    "fileHash": "sha256-22a24ab5f0d8789a675b0b225bb8138fed61781fd3296cc5c0b7c4069249056e",
+    "apiVersion": 1,
+    "hash": "22a24ab5f0d8789a675b0b225bb8138fed61781fd3296cc5c0b7c4069249056e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Wfilmizle.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Wfilmizle",
+    "internalName": "Wfilmizle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Wfilmizle · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 118964,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-bd878abbac6dd544a9cf6dd96f7c7dc1826d202cd81bb3c40209cbcf88e94cdc"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/WioCinema.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "0 WioCinema",
+    "internalName": "WioCinema",
+    "pluginClassName": "dev.wiojelt.wiocinema.WioCinemaPlugin",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Global movie and series providers with TMDB/IMDb catalog matching.",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/logo.png",
+    "apiVersion": 1,
+    "fileSize": 2358068,
+    "fileHash": "sha256-6411d6a697ee933a387e98c2773eeaa287488c2c63715b3d98d671e8855ac58f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/BingeBang.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "BingeBang",
+    "internalName": "BingeBang",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "BingeBang - Film ve Dizi Portali (bingebang.tv). 4K Ultra HD ve Full HD HLS akislari.",
+    "fileSize": 93034,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "all",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-eaab420873e962c643bca5a79f41ebf2949008aea47f61248527bbdb83c71d80"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CineCat.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "CineCat",
+    "internalName": "CineCat",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Cinecat · Dizi & Film Portalı (cinecat.eu)",
+    "fileSize": 795072,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "all",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/android-chrome-192x192.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-112463879207b1648cc5db7d094498f3d36fadeadcecae1afdd038dc83273a9b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CineSimkl.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "CineSimkl",
+    "internalName": "CineSimkl",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "CineSimkl · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 794476,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-b371231c4159e6805af7e4f1c29221baf3c2381876de6704f02a73ec73f425a7"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CineStream.cs3",
+    "status": 1,
+    "version": 487,
+    "name": "CineStream",
+    "internalName": "CineStream",
+    "authors": [
+      "megix"
+    ],
+    "description": "One stop solution for Movies, Series, Anime, AsianDrama and Torrents",
+    "fileSize": 695013,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "en",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "AsianDrama",
+      "Anime",
+      "Torrent"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ClipBox.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "ClipBox",
+    "internalName": "ClipBox",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Clip Box · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 753383,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/ClipBox.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-58b02a7562755d3f3949110f1a29545f903d1e29ffa04f164e579c1105b9e313"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/FlixNetwork.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "FlixNetwork",
+    "internalName": "FlixNetwork",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Flix Network · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 78995,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-e9a820f249e100917a1064f9b807fb5737a2d9259b8f5d092dbe4035072b75fe"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Mapple.cs3",
+    "status": 3,
+    "version": 4,
+    "name": "Mapple",
+    "internalName": "Mapple",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Mapple - Stream Movies, TV Shows & Anime in HD/4K (mapple.fun). Multi-source HLS streams.",
+    "fileSize": 104393,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "all",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/mapple.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-0c4e17e3039d2f281698d1dd28da151d3a416cf7e8115d51c5aa8ff70629454b"
+  },
+  {
+    "internalName": "MovieBoxProvider",
+    "name": "MovieBoxProvider",
+    "version": 47,
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/MovieBoxProvider.cs3",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileHash": "sha256-5ddbfba13f10d1bb92df74d475c6c04a7c11dc108a91d72230a33aa71352b98c",
+    "fileSize": 82602,
+    "status": 1,
+    "apiVersion": 1,
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "authors": [
+      "Wiojelt"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/RareFilmm.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "RareFilmm",
+    "internalName": "RareFilmm",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Rare Filmm · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 29939,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-dc32bcfabf8f5c48cfa5b96faedb7ab79c82cd1a4d4f6aa4f967ecb056525a56"
+  },
+  {
+    "name": "Velarium",
+    "internalName": "Velarium",
+    "version": 5,
+    "description": "Velarium • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Velarium.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/velarium.png",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "en",
+    "status": 1,
+    "fileSize": 141314,
+    "fileHash": "sha256-4459c5b60080fc169016387244ccb46005167913b3501b4b01e0b05fa645ac42",
+    "apiVersion": 1
+  },
+  {
+    "name": "7Reels",
+    "internalName": "SevenReels",
+    "version": 4,
+    "description": "7Reels • 4K Direct Master Stream Router (VidFast, VidCore, VixSrc)",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/SevenReels.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/7reels.png",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "language": "en",
+    "status": 1,
+    "fileSize": 133311,
+    "fileHash": "sha256-a2f13955e459392ea570d5489a12c0bb4ee1c2347f56b61ff7aeba8a5e18cfeb",
+    "apiVersion": 1
+  },
+  {
+    "name": "LightFlix",
+    "internalName": "LightFlix",
+    "pluginClassName": "dev.wiojelt.lightflix.LightFlixPlugin",
+    "version": 2,
+    "status": 1,
+    "fileSize": 141318,
+    "fileHash": "sha256-0e026f683e8f447cd07293d04817ebe928bb8c0b46a44df745ef29e5a4912beb",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/LightFlix.cs3",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "LightFlix • 4K Master M3U8 Direct Router with SHA-256 PoW Solver",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/lightflix.png",
+    "apiVersion": 1
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CizgiMax.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "CizgiMax",
+    "internalName": "CizgiMax",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Cizgi Max · TurkSinema ayrı sağlayıcı paketi",
+    "fileSize": 140889,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-6fd839ff30f7f5748d024a6f2604b2965ed25732cb58c84ae807df7168397e84",
+    "hash": "6fd839ff30f7f5748d024a6f2604b2965ed25732cb58c84ae807df7168397e84"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CizgiVeDizi.cs3",
+    "status": 3,
+    "version": 27,
+    "name": "CizgiVeDizi",
+    "internalName": "CizgiVeDizi",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Çizgi, anime, dizi ve film kataloğu; güncel merkez player ve bölüm kaynaklarını çözer.",
+    "fileSize": 142328,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/Logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-2c31d7b5669cb19d7604ad0c9c689ad00f7726767425abd42b75d197978079ef",
+    "hash": "2c31d7b5669cb19d7604ad0c9c689ad00f7726767425abd42b75d197978079ef"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CizgiPortal.cs3",
+    "status": 3,
+    "version": 4,
+    "name": "CizgiPortal",
+    "internalName": "CizgiPortal",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · Çizgi Portal çizgi dizi ve film kaynağı",
+    "fileSize": 107088,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd",
+    "filesize": 107088,
+    "hash": "5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CizgiFilmIzleInfo.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "CizgiFilmIzleInfo",
+    "internalName": "CizgiFilmIzleInfo",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · Cizgifilmizle.info çizgi film arşivi",
+    "fileSize": 108219,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b",
+    "filesize": 108219,
+    "hash": "920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/IzleOyna.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "IzleOyna",
+    "internalName": "IzleOyna",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · IzleOyna çizgi film kaynağı",
+    "fileSize": 103804,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-bcd8b61b979deae506e570fa9c6678ad35613fbc72b6b75c3d7cf679c3e7786f",
+    "filesize": 103804,
+    "hash": "bcd8b61b979deae506e570fa9c6678ad35613fbc72b6b75c3d7cf679c3e7786f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CizgiFilmTv.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "CizgiFilmTv",
+    "internalName": "CizgiFilmTv",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · Cizgifilm.tv çizgi film kataloğu",
+    "fileSize": 107818,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-f79fbf79313915f019c93aa99e9cfb982e22a00953965b90ba956d4128d192af",
+    "filesize": 107818,
+    "hash": "f79fbf79313915f019c93aa99e9cfb982e22a00953965b90ba956d4128d192af"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CizgiDiziNet.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "CizgiDiziNet",
+    "internalName": "CizgiDiziNet",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · ÇizgiDizi.net çizgi dizi arşivi",
+    "fileSize": 140000,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f",
+    "hash": "c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CizgiSite.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "CizgiSite",
+    "internalName": "CizgiSite",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · cizgi.site Türkçe çizgi film kaynağı",
+    "fileSize": 106616,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-84e130b67daec665e58da48e18682caffcc481dbf97e48d133468715336547f1",
+    "filesize": 106616,
+    "hash": "84e130b67daec665e58da48e18682caffcc481dbf97e48d133468715336547f1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/MinikaCocuk.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "MinikaCocuk",
+    "internalName": "MinikaCocuk",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · Minika Çocuk resmî program ve video kataloğu",
+    "fileSize": 113561,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-e8e399326fdabf12a93b92e11e3aead40ab4a15f4012d25c85cfb08b39ddd6f1",
+    "filesize": 113561,
+    "hash": "e8e399326fdabf12a93b92e11e3aead40ab4a15f4012d25c85cfb08b39ddd6f1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/MinikaGO.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "MinikaGO",
+    "internalName": "MinikaGO",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · Minika GO resmî program ve video kataloğu",
+    "fileSize": 113547,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-fa5f07b2a3992222c6182ad0210fc2b5908ddf750e859d78f4c8a75b792d4c04",
+    "filesize": 113547,
+    "hash": "fa5f07b2a3992222c6182ad0210fc2b5908ddf750e859d78f4c8a75b792d4c04"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TurkceCizgiFilmArsivi.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "TurkceCizgiFilmArsivi",
+    "internalName": "TurkceCizgiFilmArsivi",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioKids · Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
+    "fileSize": 109197,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-243d686ac1c3c47a3385180bdd05e5bfbbe4a5d85cffb9eccebe70227031c80d",
+    "filesize": 109197,
+    "hash": "243d686ac1c3c47a3385180bdd05e5bfbbe4a5d85cffb9eccebe70227031c80d"
+  },
+  {
+    "name": "0 WioSpor",
+    "internalName": "WioSpor",
+    "version": 59,
+    "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/WioSpor.cs3",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 837265,
+    "fileHash": "sha256-9f820774e1ff9e9b3dda8d12e5037a29050ab308f9481948805643c16cf503df",
+    "apiVersion": 1,
+    "hash": "fb6a4caa5b38bf5fede57b5a5cf60f8ff9ecf81aeede488d5094024ea8b6534e",
+    "filesize": 846406
+  },
+  {
+    "name": "1 v10 Spor",
+    "internalName": "BirdirbirIPTV",
+    "version": 28,
+    "description": "v10 Spor / IPTV - 17 seÃ§ili canlÄ± liste, beIN, S Sport, Tivibu, tabii, Exxen, ulusal ve dÃ¼nya kanallarÄ±",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/BirdirbirIPTV.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/logo.png",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 238394,
+    "fileHash": "sha256-a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
+    "apiVersion": 1
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArdaSpor.cs3",
+    "status": 3,
+    "version": 12,
+    "name": "ArdaSpor",
+    "internalName": "ArdaSpor",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "ğŸŸ¢ Kaynak: ArdaSpor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "fileSize": 182830,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/ArdaSpor.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de"
+  },
+  {
+    "name": "BasketballReplays",
+    "internalName": "BasketballReplays",
+    "version": 3,
+    "description": "BasketballReplays Â· Full game replays (NBA, EuroLeague)",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/BasketballReplays.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/BasketballReplays.png",
+    "tvTypes": [
+      "Movie",
+      "Others"
+    ],
+    "language": "en",
+    "status": 3,
+    "fileSize": 190236,
+    "fileHash": "sha256-7842f847e93a3c44a18d8150a4fd5eb2ba77bd0739795867f23b041411f17715",
+    "apiVersion": 1
+  },
+  {
+    "name": "BasketballVideo",
+    "internalName": "BasketballVideo",
+    "version": 3,
+    "description": "BasketballVideo Â· Game replays & highlights (AfiÅŸ destekli)",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/BasketballVideo.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/BasketballVideo.png",
+    "tvTypes": [
+      "Movie",
+      "Others"
+    ],
+    "language": "en",
+    "status": 3,
+    "fileSize": 170982,
+    "fileHash": "sha256-1114aa4a1ffda6b58c2dda5bbf7db27b6b12d1bec86d6de0881930d8e413d2d6",
+    "apiVersion": 1
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/BetmatikTV.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "BetmatikTV",
+    "internalName": "BetmatikTV",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Betmatik TV canlÄ± spor kanallarÄ± Â· otomatik alan gÃ¼ncelleme",
+    "fileSize": 219083,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/BetmatikTV.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/BeyazElma.cs3",
+    "status": 3,
+    "version": 12,
+    "name": "BeyazElma",
+    "internalName": "BeyazElma",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "ğŸŸ¢ Kaynak: BeyazElma Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "fileSize": 219121,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/BeyazElma.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-4948e352375d04fad0510847b0127aa8226176e7ac1aaf048ae7ff7d058adcd6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DomatesTV.cs3",
+    "status": 3,
+    "version": 6,
+    "name": "DomatesTV",
+    "internalName": "DomatesTV",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Domates TV dinamik spor kanallarÄ±",
+    "fileSize": 171289,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/DomatesTV.webp",
+    "apiVersion": 1,
+    "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/JestYayin.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "JestYayin",
+    "internalName": "JestYayin",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "JestYayin canlÄ± maÃ§lar ve spor kanallarÄ±",
+    "fileSize": 235405,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa"
+  },
+  {
+    "internalName": "KoolTV",
+    "name": "Kool TV",
+    "version": 1,
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/KoolTV.cs3",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileHash": "sha256-bf354d6dcbf40c47e473f8987ac62503ec63fbc71fb0dda686fa4dc38fc766f7",
+    "fileSize": 26410,
+    "status": 1,
+    "apiVersion": 1,
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "authors": [
+      "Wiojelt"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/KralSporHD.cs3",
+    "status": 3,
+    "version": 5,
+    "name": "KralSporHD",
+    "internalName": "KralSporHD",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "ğŸ‘‘ Kaynak: KralSporHD Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "fileSize": 176010,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/KralSporHD.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/MahsunSports.cs3",
+    "status": 3,
+    "version": 9,
+    "name": "MahsunSports",
+    "internalName": "MahsunSports",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "ğŸŸ¢ Kaynak: MahsunSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "fileSize": 178888,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/MahsunSports.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/NetVGold.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "NetVGold",
+    "internalName": "NetVGold",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "NETV Gold uygulamasÄ±nÄ±n doÄŸrulanmÄ±ÅŸ spor kanallarÄ±",
+    "fileSize": 230994,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/NetVGold.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-d1bf7dcba3da7b13d21850505d7a3e297c0b5cf890fba0d3acfba352a0114b73"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/PapazSports.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "PapazSports",
+    "internalName": "PapazSports",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "PapazSports canlÄ± kanal ve maÃ§ listesi, artan alan adÄ± keÅŸfi ve gÃ¼ncelleme ekranÄ±.",
+    "fileSize": 230234,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/PapazSports.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3"
+  },
+  {
+    "name": "PatronHD",
+    "internalName": "PatronHD",
+    "version": 17,
+    "description": "ğŸ”´ Kaynak: PatronHD / Patronspor Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/PatronHD.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/PatronHD.png",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 219044,
+    "fileHash": "sha256-ee04166393f2320c11ed8722d209ab4b7ba0a2f1a1b32fbc5ed08560824d49b3",
+    "apiVersion": 1
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/SelcukSports.cs3",
+    "status": 3,
+    "version": 12,
+    "name": "SelcukSports",
+    "internalName": "SelcukSports",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "ğŸŸ¢ Kaynak: SelÃ§ukSports Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "fileSize": 174401,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/SelcukSports.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Streamed.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "Streamed",
+    "internalName": "Streamed",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "ğŸŸ¢ Kaynak: Streamed â€¢ @Kraptor123 | @kekikanime Â· Futbol, Basketbol, Tenis, Kriket, DÃ¶vÃ¼ÅŸ ve daha fazlasÄ±.",
+    "fileSize": 169440,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/Streamed.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-779e29401bfa0617bce8094d3ab5dfff85dfea354e79d88a70e24ed9fa4614b0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Taraftarium24.cs3",
+    "status": 3,
+    "version": 14,
+    "name": "Taraftarium24",
+    "internalName": "Taraftarium24",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "ğŸ”´ Kaynak: Taraftarium24 Â· EmeÄŸi iÃ§in teÅŸekkÃ¼rler â™¥ Â· @wiojelt",
+    "fileSize": 175648,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/Taraftarium24.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TRGoals.cs3",
+    "status": 3,
+    "version": 3,
+    "name": "TRGoals",
+    "internalName": "TRGoals",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TRGoals dinamik spor kanallarÄ± ve alan gÃ¼ncelleme ekranÄ±",
+    "fileSize": 232719,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/TRGoals.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd"
+  },
+  {
+    "name": "Mien TV",
+    "internalName": "VionTV",
+    "pluginClassName": "dev.wiojelt.viontv.VionTVPlugin",
+    "version": 7,
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/VionTV.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/MienTV.webp",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "description": "Mien TV canlı TV kanallarını kategori, arama ve kanal logolarıyla sunar.",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 161887,
+    "fileHash": "sha256-08946613d2f850489fa4a18be253ab46fe98eba4658f10ab5b7b9fef876ddd42",
+    "apiVersion": 1,
+    "filesize": 161887,
+    "hash": "08946613d2f850489fa4a18be253ab46fe98eba4658f10ab5b7b9fef876ddd42"
+  },
+  {
+    "name": "LeoTV",
+    "internalName": "LeoTV",
+    "version": 2,
+    "description": "LeoTV / LeoGrand canlı spor ve TV yayınları (Dinamik AES-CBC akış çözücü)",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/LeoTV.cs3",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 157849,
+    "fileHash": "sha256-dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e",
+    "apiVersion": 1
+  },
+  {
+    "name": "AtomSpor",
+    "internalName": "AtomSpor",
+    "version": 2,
+    "description": "AtomSporTV canlı spor kanalları ve maç yayınları",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/AtomSpor.cs3",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 158179,
+    "fileHash": "sha256-bd733112e5527ee491ce087b139624711e7e575f504233d91a41f2a6be1a8a26",
+    "apiVersion": 1
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/StbTV.cs3",
+    "status": 3,
+    "version": 7,
+    "name": "StbTV",
+    "internalName": "StbTV",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Stalker STB Canlı TV & Spor. Linkler en az 2, en fazla 6 kişiliktir. Kesintisiz canlı yayın akışı ve logo desteği.",
+    "fileSize": 284811,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-64e0adef2cc49216088b7f9df6002528f1af14bb75fe2c6a5a8054076bbd63ca"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/AslanTV.cs3",
+    "status": 3,
+    "version": 11,
+    "name": "AslanTV",
+    "internalName": "AslanTV",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "🟢 Kaynak: Aslan TV · Derleme izni ve emeği için yapımcısına teşekkürler ♥ · @wiojelt · WARP gerekebilir.",
+    "fileSize": 266087,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/AslanTV.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3abc75e13cc76b6867f12ef6afa5ea3fc5f6910088724459163d7bd4a806ed0d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/KoalaTV.cs3",
+    "status": 3,
+    "version": 5,
+    "name": "KoalaTV",
+    "internalName": "KoalaTV",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "KoalaTV · Canlı TV kanalları, spor, ulusal ve dünya yayınları.",
+    "fileSize": 547125,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/koalatv.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-61a9c4feee1f6f94dcf76cd2d6e6a6875bb5e7686dd6440db65e7f705b248736"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/NewTVLive.cs3",
+    "status": 3,
+    "version": 4,
+    "name": "NewTVLive",
+    "internalName": "NewTVLive",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "NewTV Live · Canlı TV, Türk kanalları, spor, sinema & ulusal yayınlar. PIN korumalı yetişkin bölümü.",
+    "fileSize": 180632,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/newtvlive.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8c6a381eb8c02bb98feab240f9fa40df467443a656d8537728ee061219112b82",
+    "filesize": 180632,
+    "hash": "8c6a381eb8c02bb98feab240f9fa40df467443a656d8537728ee061219112b82"
+  },
+  {
+    "name": "çiftd2m",
+    "internalName": "CiftD2M",
+    "version": 2,
+    "description": "çiftd2m · py.md/json canlı yayınları ve dinamik kategori yönetimi.",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/CiftD2M.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/ciftd2m.png",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 181360,
+    "fileHash": "sha256-b6896901f518629155cb285e3e4d2f5a48364439b433b537e9e13ea607a14ab8",
+    "apiVersion": 1,
+    "hash": "b6896901f518629155cb285e3e4d2f5a48364439b433b537e9e13ea607a14ab8",
+    "filesize": 181360
+  },
+  {
+    "name": "TimStreams",
+    "internalName": "TimStreams",
+    "version": 4,
+    "description": "TimStreams - Spor ve Canlı Yayınlar",
+    "authors": [
+      "Wiojelt"
+    ],
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TimStreams.cs3",
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/logo.png",
+    "tvTypes": [
+      "Live"
+    ],
+    "language": "tr",
+    "status": 3,
+    "fileSize": 181013,
+    "fileHash": "sha256-0512185930a054789a25b0daad7cefa8814a756f060595eb01700751baa38dd5",
+    "apiVersion": 1,
+    "filesize": 181013,
+    "hash": "0512185930a054789a25b0daad7cefa8814a756f060595eb01700751baa38dd5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/AnimeciX.cs3",
+    "status": 3,
+    "version": 8,
+    "name": "AnimeciX",
+    "internalName": "AnimeciX",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Animeci X · Anime sağlayıcısı",
+    "fileSize": 117919,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-7407f129f50e7c67a0e8c14a70be1662f45afb9378ed4dd708965cb506660fc4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Anizium.cs3",
+    "status": 3,
+    "version": 1,
+    "name": "Anizium",
+    "internalName": "Anizium",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Anizium · 4K ve 2K dublajlı anime sağlayıcısı",
+    "fileSize": 94972,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/embed-logo.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-c46959e6b88dac701150b446d7d7b6551b7a9c5a010000903796dac615a92659"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/AsyaAnimeleri.cs3",
+    "status": 3,
+    "version": 10,
+    "name": "AsyaAnimeleri",
+    "internalName": "AsyaAnimeleri",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "AsyaAnimeleri · Türkçe altyazılı anime sağlayıcısı",
+    "fileSize": 118915,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-e319da56670c523e59fd30615e1db05c9b3b193e0adcd14858148221e09c37bd",
+    "filesize": 118915,
+    "hash": "e319da56670c523e59fd30615e1db05c9b3b193e0adcd14858148221e09c37bd"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TurkAnime.cs3",
+    "status": 0,
+    "version": 8,
+    "name": "TürkAnime (o7)",
+    "internalName": "TurkAnime",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TurkAnime · Anime sağlayıcısı",
+    "fileSize": 84423,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-16e5d1b5062bd933f8f765f184f285f661611a62e3c095591ced5de035b2d98c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/AniArsiv.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "AniArşiv",
+    "internalName": "AniArsiv",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "AniArşiv · Güncel ve klasik anime arşivi, Türkçe altyazı",
+    "fileSize": 110540,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-a7d810e4251f671641eb91498e505b8e433b0acbd79e8599e8caaa274541e80e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TrAnimeIzle.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "TrAnimeİzle",
+    "internalName": "TrAnimeIzle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "TrAnimeİzle · Türkiye'nin en popüler anime izleme platformu",
+    "fileSize": 111020,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/favicon.ico",
+    "apiVersion": 1,
+    "fileHash": "sha256-abe0eeb473134534dfd2cb6384a7cb4e4a7f2c1b7d09ce1066a34d872fb9bcca"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/OpenAnime.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "OpenAnime",
+    "internalName": "OpenAnime",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "OpenAnime (openani.me) · Yüksek kaliteli anime arşivi ve Türkçe altyazı",
+    "fileSize": 44349,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/favicon512.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-aadca9c73a48bd8020d586daa57d9e3665e0354b6f9af87e70617e1cdf14b4a4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/AnizmProvider.cs3",
+    "status": 3,
+    "version": 24,
+    "name": "Anizm",
+    "internalName": "AnizmProvider",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Anizm (anizm.com.tr) · 30 kategori, son bölümler ve HD oynatıcı",
+    "fileSize": 113819,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/logo_128x128.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-b7d62ac59f41752ca0baa165e1f6b0d83f2880991cd0bc776f88fb3aa3d455f3"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DiziAsya.cs3",
+    "status": 3,
+    "version": 14,
+    "name": "DiziAsya",
+    "internalName": "DiziAsya",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "DiziAsya · Kore, Japon ve Çin Dizileri & Asya Sineması (diziasya.com)",
+    "fileSize": 139017,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "TvSeries",
+      "Movie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/apple-touch-icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08",
+    "hash": "26cb586a210ed8b616738d000744203dfbaa14266c8867b2b7df40fbbba91f08",
+    "filesize": 139017
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/DiziKorea.cs3",
+    "status": 3,
+    "version": 9,
+    "name": "DiziKorea",
+    "internalName": "DiziKorea",
+    "authors": [
+      "Wiojelt",
+      "CloudStreamTR",
+      "kraptor"
+    ],
+    "description": "Asya dizileri ve filmleri. Yayınlanmamış bölümlerde 'Bu bölümü sizler için hazırlıyoruz' bilgisi bölüm açıklamasında gösterilir.",
+    "fileSize": 121563,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "AsianDrama",
+      "Movie"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-4c10177811c985a4cbd5e21067fb2cb96c4ab665222365e2b4e5fbff4a1fbe4a",
+    "filesize": 121563,
+    "hash": "4c10177811c985a4cbd5e21067fb2cb96c4ab665222365e2b4e5fbff4a1fbe4a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TRasyalog.cs3",
+    "status": 3,
+    "version": 9,
+    "name": "TRasyalog",
+    "internalName": "TRasyalog",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "AsyaLog · Asya dizileri sağlayıcısı",
+    "fileSize": 109206,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Documentary"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-c6c1e83192ae7adfaa390b2360470b289c4bb38243ecb79c81f038871e94ae5c",
+    "filesize": 109206,
+    "hash": "c6c1e83192ae7adfaa390b2360470b289c4bb38243ecb79c81f038871e94ae5c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/HintFilmIzle.cs3",
+    "status": 3,
+    "version": 2,
+    "name": "HintFilmİzle",
+    "internalName": "HintFilmIzle",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "HintFilmİzle · En yeni Hint ve Asya filmleri & dizileri (hintfilmizle.com)",
+    "fileSize": 166127,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "language": "tr",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/hintfilmizle.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3b0d59a0f9bd0f457ccbaf6d2bcf45687a9625135adf13f0b9a207ba4af08741",
+    "filesize": 166127,
+    "hash": "3b0d59a0f9bd0f457ccbaf6d2bcf45687a9625135adf13f0b9a207ba4af08741"
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-7fe7540579262bf8468484ef54f12ef3ec44919d8510cc5158c4a6fca630dbf0",
+    "fileSize": 49928,
+    "internalName": "ArcanaShortizle",
+    "language": "tr",
+    "name": "(Arcana Drama) Shortİzle",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaShortizle.cs3",
+    "version": 4
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı ve çoklu altyazı.",
+    "fileHash": "sha256-706c839082cde124f2b4531115cf4bcf92224dbd709cb4f9638bfed8bd75e101",
+    "fileSize": 56764,
+    "internalName": "ArcanaNarto",
+    "language": "tr",
+    "name": "(Arcana Drama) Narto",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "Anime",
+      "Movie"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaNarto.cs3",
+    "version": 5
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-7ed67e7346232fe3bcc477637e3892eededbf320188976091b80e7bc043ac017",
+    "fileSize": 30951,
+    "internalName": "ArcanaIzleGec",
+    "language": "tr",
+    "name": "(Arcana Drama) İzleGeç",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaIzleGec.cs3",
+    "version": 4
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-bdd5a252e76c17260ed5b41c72437d0ebb4d2166d27ee31881b57847ed82201f",
+    "fileSize": 57282,
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/favicon.png",
+    "internalName": "ArcanaFullDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) FullDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaFullDrama.cs3",
+    "version": 5
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-42bc02a1abe37b104308cacd59e976bfd69e7d73eb27373aec73ecf38a459e0e",
+    "fileSize": 34354,
+    "internalName": "ArcanaDramaTR",
+    "language": "tr",
+    "name": "(Arcana Drama) TR",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaDramaTR.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-c8d02f8d56cc2efa691916daddf5aa569bba363245321f8716f33e0d89b038c6",
+    "fileSize": 53526,
+    "internalName": "ArcanaDramaDizilerim",
+    "language": "tr",
+    "name": "(Arcana Drama) Dizilerim",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaDramaDizilerim.cs3",
+    "version": 4
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-8ef656f93f3e58b662d3a585b346d95d36112b910651f176faeb48657f534fbd",
+    "fileSize": 46849,
+    "internalName": "ArcanaDramaVakti",
+    "language": "tr",
+    "name": "(Arcana Drama) Vakti",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaDramaVakti.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-ec6051b06299e3909a883da27659ecf6c66419ac6b6a99a720600cc62cc9b7af",
+    "fileSize": 75393,
+    "internalName": "ArcanaDramacix",
+    "language": "tr",
+    "name": "(Arcana Drama) Cix",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaDramacix.cs3",
+    "version": 20
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-1cd5051b318a7b2954d9b8fd94cb7af64759d1e3c5ef2b70a5e98f8bf2b48161",
+    "fileSize": 56019,
+    "internalName": "ArcanaLiderShort",
+    "language": "tr",
+    "name": "(Arcana Drama) LiderShort",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaLiderShort.cs3",
+    "version": 8
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-6bc08a482bc2ba07d22132bc9a803fbbea551f6947472df96241da52ba2696ce",
+    "fileSize": 72093,
+    "internalName": "ArcanaDramaDunyam",
+    "language": "tr",
+    "name": "(Arcana Drama) DramaDünyam",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaDramaDunyam.cs3",
+    "version": 3
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-a5f89d7b7c8d749e6eef94f4d443a308196d76d16e5704f434011b11b74142f5",
+    "fileSize": 69491,
+    "internalName": "ArcanaDirectDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) DirectDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaDirectDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "",
+    "fileHash": "sha256-84a054f20a518b95cc014e684534c955e5235292d3bb1db054d05535d7991040",
+    "fileSize": 83288,
+    "internalName": "ArcanaVerticalShorts",
+    "language": "tr",
+    "name": "(Arcana Drama) VerticalShorts",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaVerticalShorts.cs3",
+    "version": 5
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-3e16234fefbe25ba6d21ad0ec355140dce1b007e9e5d19e5c03dbd7048435471",
+    "fileSize": 54469,
+    "internalName": "ArcanaAnyShort",
+    "language": "tr",
+    "name": "(Arcana Drama) AnyShort",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaAnyShort.cs3",
+    "version": 3
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-8dafad7854d98be2dbc1f3b378f6733b00b7f694b3607fb594d0b3c2a85d75be",
+    "fileSize": 58226,
+    "internalName": "ArcanaMiniDiziIzle",
+    "language": "tr",
+    "name": "(Arcana Drama) MiniDiziİzle",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaMiniDiziIzle.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-cd54c9ddf895a9e1559950995a5793cd737ff6bb5fe543f317faef0656b7ed53",
+    "fileSize": 105329,
+    "internalName": "ArcanaLiderDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) LiderDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaLiderDrama.cs3",
+    "version": 29
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-b07aaf0a0c4132cbe611f0d5fd255909bb308d485cdbb209a70c1036be00beb5",
+    "fileSize": 15414,
+    "internalName": "ArcanaFreeDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) FreeDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaFreeDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-237d16123c1d954f915f6d3e24b8618e5191713e4ad381fa7874184354a72304",
+    "fileSize": 13723,
+    "internalName": "ArcanaShortMax",
+    "language": "tr",
+    "name": "(Arcana Drama) ShortMax",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaShortMax.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-9a873606cb207251d22cd17c8835be34d1830a7eab7288b49d21e3d273496576",
+    "fileSize": 24126,
+    "internalName": "ArcanaDramaBox",
+    "language": "tr",
+    "name": "(Arcana Drama) DramaBox",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaDramaBox.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-6ecc13ac788c9c292a3230a1a7e86aa105f41aa2ab8443f54058ddaf24cc1392",
+    "fileSize": 20978,
+    "internalName": "ArcanaTryDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) TryDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaTryDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-fd9e6d30acf8afe45fb22195e486b5b276986ba159b43dda567777a0e5268d16",
+    "fileSize": 27153,
+    "internalName": "ArcanaNetShort",
+    "language": "tr",
+    "name": "(Arcana Drama) NetShort",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaNetShort.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-f93847a1b8822762c94c01a4d867a922928a21155373441ba34a02abd06eccfa",
+    "fileSize": 17134,
+    "internalName": "ArcanaBamcle",
+    "language": "tr",
+    "name": "(Arcana Drama) Bamcle",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaBamcle.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "",
+    "fileHash": "sha256-3a7ea592827b148395e0b10de0f187dc65cc98e04a15f6304944b6bcb9f16e7d",
+    "fileSize": 16292,
+    "internalName": "ArcanaDmaxDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) DmaxDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaDmaxDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "",
+    "fileHash": "sha256-33a111c0f1ba633c10db32ba836a849e857dd6fb576998d17ca9cd3cd24be440",
+    "fileSize": 11212,
+    "internalName": "ArcanaGreatDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) GreatDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaGreatDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "",
+    "fileHash": "sha256-3fc4f3c88ec6289166025ecbb6085bc6970481152f3e64476f6e553372fa0fcb",
+    "fileSize": 15256,
+    "internalName": "ArcanaHiDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) HiDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaHiDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "",
+    "fileHash": "sha256-b490f2dccfb41b993fd26a4260b65cddae8a40390c8d03561c186132eeb87a9c",
+    "fileSize": 11877,
+    "internalName": "ArcanaLoveDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) LoveDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaLoveDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "",
+    "fileHash": "sha256-5384d3c05cb76262d5610d23bd6c4884772980b8865ec84e326e25d554cfea2a",
+    "fileSize": 11055,
+    "internalName": "ArcanaMicroDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) MicroDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaMicroDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-beb4918fe511c2e67416bfbbf55abd0e0af0d4185a1201b29eb3759644a6ffc6",
+    "fileSize": 20583,
+    "internalName": "ArcanaMinuteDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) MinuteDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaMinuteDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-5ac94bca82f6869b95a9da35e87327f69c7b3f03815f816fff39646085186fb8",
+    "fileSize": 18972,
+    "internalName": "ArcanaMuseDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) MuseDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaMuseDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-4b0198224c31ccf94a525193bc675dfbd8a97065d83a8ab5f9f744bc664412e7",
+    "fileSize": 19056,
+    "internalName": "ArcanaMyDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) MyDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaMyDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "",
+    "fileHash": "sha256-31c5e5eb700d5b3d92064405b2f4dd724d9def03b913b6844ddc41e559bc2253",
+    "fileSize": 16711,
+    "internalName": "ArcanaOiDrama",
+    "language": "tr",
+    "name": "(Arcana Drama) OiDrama",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaOiDrama.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe altyazı.",
+    "fileHash": "sha256-328c48b582055cff7be4392fc31dedc25d74deff9ea9ebb46b1228f85f0148af",
+    "fileSize": 19821,
+    "internalName": "ArcanaShotShort",
+    "language": "tr",
+    "name": "(Arcana Drama) ShotShort",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaShotShort.cs3",
+    "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "ArcanaDrama"
+    ],
+    "description": "Türkçe dublaj ve Türkçe altyazı.",
+    "fileHash": "sha256-0c01871e93e56bf3866c877f2626e9e62a1e3c88e0c0441794670b085f624a31",
+    "fileSize": 17160,
+    "internalName": "ArcanaWioShort",
+    "language": "tr",
+    "name": "(Arcana Drama) WioShort",
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "status": 1,
+    "tvTypes": [
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/ArcanaWioShort.cs3",
+    "version": 1
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/cloud-sync.png",
+    "fileHash": "sha256-62e6f731e5aa5e201f0c7fa68219088d4bead34d81b9c33c707dbe1f9f744737",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileSize": 119510,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "pltmustafa"
+    ],
+    "tvTypes": [
+      "All"
+    ],
+    "version": 16,
+    "internalName": "Cloud-Sync",
+    "description": "Cloud sync plugin for Cloudstream - syncs bookmarks, settings, extensions, watch history across devices",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/Cloud-Sync.cs3",
+    "name": "Cloud-Sync"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/icon_party.png",
+    "fileHash": "sha256-6f8892af2a6a8d9d839a33097268ba99ebf0719afa2c0c263c790cafe440205a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileSize": 77686,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "pltmustafa"
+    ],
+    "tvTypes": [
+      "All"
+    ],
+    "version": 8,
+    "internalName": "plt-party",
+    "description": "plt-party - Sevdiklerinizle senkronize bir şekilde izlemenizi sağlar.",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/plt-party.cs3",
+    "name": "plt-party"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/icon_tv.png",
+    "fileHash": "sha256-01da9b9941fddd0c38b295b012e04a8d650dcfb20521e1ea952227b01800ff8e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileSize": 45746,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "pltmustafa"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 5,
+    "internalName": "plt-tv",
+    "description": "plt-tv - M3U/M3U8 çalma listeleri ve canlı TV yayınlarını oynatıcı eklentisi",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/plt-tv.cs3",
+    "name": "plt-tv"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/eUBvwF8qxYbAB-teSb1o3PSvKDUbjQzJO5xuqAiXzncQo55_Gp9aByEaJ79a1lDS6zecy-SvzOLSK-UIRmcTYQ=s320",
+    "fileHash": "sha256-bc0d341b51844222c5a3046f42ff2ff1aa2a0e93d41fa35bb4ad9b753227e38d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileSize": 110054,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "pltmustafa"
+    ],
+    "tvTypes": [
+      "All"
+    ],
+    "version": 7,
+    "internalName": "trakt-sync",
+    "description": "İzlenen içerikleri otomatik izlendi olarak işaretler ve izleme listesini senkronize eder.",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/trakt-sync.cs3",
+    "name": "trakt-sync"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/assets/icon-live-hub.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileSize": 124518,
+    "fileHash": "sha256-3b47e07ae249aa29f447743f5a219e2636b90fc3e7c10bd9e8c64920d492704c",
+    "status": 1,
+    "authors": [
+      "sika200581"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 4,
+    "internalName": "LiveHub",
+    "description": "All top live streams in one place — Twitch, Kick, YouTube Live, Rumble",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/LiveHub-v4.cs3",
+    "name": "Live Hub",
+    "language": "uni"
+  },
+  {
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileSize": 48413,
+    "fileHash": "sha256-69f300f6d1748e879f066166090ee9134929707ef811493a4d517294cfc7a5b4",
+    "status": 1,
+    "authors": [
+      "CranberrySoup",
+      "sika200581"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 9,
+    "internalName": "TwitchDiscover",
+    "description": "Twitch live discover — top streams, categories, channel pages",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/TwitchDiscover.cs3",
+    "name": "Twitch Discover",
+    "language": "uni"
+  },
+  {
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileSize": 56239,
+    "fileHash": "sha256-da5e511983c2e57fe6468aec66addea05d645b60b8c0f3d830ae42be8be12efc",
+    "status": 1,
+    "authors": [
+      "sika200581"
+    ],
+    "tvTypes": [
+      "Live",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "KickDiscover",
+    "description": "Kick live discover — top streams, categories, channel pages",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/KickDiscover.cs3",
+    "name": "Kick Discover",
+    "language": "uni"
+  },
+  {
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileSize": 23562,
+    "fileHash": "sha256-8e9b41982506eed58707dce20f3da133e4d671a6eb160b9da450182054776790",
+    "status": 1,
+    "authors": [
+      "sika200581"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 1,
+    "internalName": "YouTubeLiveDiscover",
+    "description": "YouTube Live discover — live streams only",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/YouTubeLiveDiscover.cs3",
+    "name": "YouTube Live Discover",
+    "language": "uni"
+  },
+  {
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/LeeKaos/kaos",
+    "fileSize": 26484,
+    "fileHash": "sha256-23739964011e2eba2b6420e5fd83e777d1ea4538081b91f3d000eeb3adadd265",
+    "status": 1,
+    "authors": [
+      "sika200581"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "RumbleDiscover",
+    "description": "Rumble live discover — Live now via fast JSON feed",
+    "url": "https://raw.githubusercontent.com/LeeKaos/kaos/builds/plugins/RumbleDiscover-v6.cs3",
+    "name": "Rumble Discover",
+    "language": "uni"
+  }
+]
